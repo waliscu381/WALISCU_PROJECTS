@@ -1,0 +1,366 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap");
+
+/*=============== VARIABLES CSS ===============*/
+:root {
+  --header-height: 3.5rem;
+
+  --first-color: #182A3e;
+  --text-color: hsl(34, 85%, 90%);
+  --header-color: hsl(34, 85%, 90%);
+  --color-woho: black;
+
+  --body-font: 'Space Grotesk', sans-serif;
+  --biggest-font-size: 2.375rem;
+  --normal-font-size: .938rem;
+  --smaller-font-size: .75rem;
+}
+
+@media screen and (min-width: 1024px) {
+  :root {
+    --biggest-font-size: 5rem;
+    --normal-font-size: 1rem;
+    --smaller-font-size: .813rem;
+  }
+}
+
+/*=============== BASE ===============*/
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: var(--body-font);
+  font-size: var(--normal-font-size);
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+ul { list-style: none; }
+a { text-decoration: none; }
+img { max-width: 100%; height: auto; }
+
+.container {
+  max-width: 1024px;
+  margin-left: 1.5rem;
+  margin-right: 1.5rem;
+}
+
+.main { overflow: hidden; }
+
+/*=============== HEADER ===============*/
+.header {
+  position: fixed;
+  width: 100%;
+  background-color: transparent;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.nav {
+  height: var(--header-height);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav__logo, 
+.nav__toggle {
+  color: var(--text-color);
+  display: inline-flex;
+}
+
+.nav__logo {
+  font-weight: 1000;
+  font-size: var(--normal-font-size);
+  color: var(--header-color);
+}
+
+.nav__toggle {
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.nav__list {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+}
+
+.nav__link { color: var(--text-color); }
+
+.nav__item{
+  top: 1rem;
+  right: 1.5rem;
+  font-size: 3rem;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+.show-menu { top: 0; }
+
+/*=============== HOME ===============*/
+.home {
+  background-color: var(--first-color);
+  padding: 9rem 0 2rem;
+  height: 200vh;
+  display: grid;
+}
+
+.home__container {
+  display: grid;
+  align-content: center;
+  row-gap: 2.5rem;
+}
+
+.home__data {
+  text-align: center;
+}
+
+.home__title {
+  font-size: var(--biggest-font-size);
+  margin: .75rem 0;
+}
+
+.home__button {
+  margin-top: 2rem;
+  display: inline-block;
+  background-color: var(--color-woho);
+  color:white;
+  padding: .80rem 1.5rem;
+  border-radius: 3rem;
+  transition: .4s;
+}
+
+.home__button:hover {
+  box-shadow: 0 4px 12px hsla(38, 69%, 8%, .2);
+}
+
+.home__img img {
+  width: 230px;
+  animation: floaty 0.9s infinite alternate;
+}
+
+.home__img2:hover {
+  animation: floaty 1.8s infinite alternate;
+}
+
+.home__img,
+.home__img2 {
+  justify-self: center;
+}
+
+.home__shadow {
+  width: 130px;
+  height: 24px;
+  background-color: hsla(38, 21%, 19%, .16);
+  margin: 0 auto;
+  border-radius: 50%;
+  filter: blur(7px);
+  animation: shadow 1.8s infinite alternate;
+}
+
+.home__footer {
+  display: flex;
+  justify-content: center;
+  column-gap: .5rem;
+  font-size: var(--smaller-font-size);
+  align-self: flex-end;
+}
+
+/* Animations */
+@keyframes floaty {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(15px); }
+}
+
+@keyframes shadow {
+  0% { transform: scale(1, 1); }
+  100% { transform: scale(.85, .85); }
+}
+
+/*=============== IMAGE CONTAINER ===============*/
+.img-container {
+  cursor:pointer;
+  width: 500px;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items:center;
+  position: relative;
+  filter: grayscale(100%);
+  background-color: #363636;
+  transition: all 0.3s;
+}
+
+.img-container img{
+    position: absolute;
+    bottom: 100;
+    transform-origin: bottom;
+    transition: transform 0.3s;
+    height: 500px;
+}
+
+.img-container:hover img{ transform: scale(1.3); }
+.img-container:hover{ filter: grayscale(0); background-color: black; }
+
+/*=============== BREAKPOINTS ===============*/
+@media screen and (max-width: 320px) {
+  .home { padding-top: 7rem; }
+
+}
+
+@media screen and (min-width: 767px) {
+  .nav { height: calc(var(--header-height) + 1.5rem); }
+  .nav__toggle, .nav__item { display: flex; }
+  .nav__list { flex-direction: row; column-gap: 3.5rem; }
+}
+
+@media screen and (min-width: 1024px) {
+  .home__container {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    column-gap: 2rem;
+  }
+
+  .home__data { text-align: initial; }
+  .home__img img { width: 400px; }
+  .home__shadow { width: 250px; height: 40px; }
+}
+
+@media screen and (min-width: 1048px) {
+  .container { margin-left: auto; margin-right: auto; }
+}
+
+@media screen and (min-width: 2048px) {
+  body { zoom: 1.7; }
+  .home { height: initial; row-gap: 4rem; }
+}
+
+@media screen and (min-width: 3840px) {
+  body { zoom: 3.1; }
+}
+
+/*========================================================
+   >>>>>>>>>>>  RESPONSIVE FIX FOR DON BEANI IMAGE  <<<<<<
+=========================================================*/
+
+/* Make the second image show correctly on small screens */
+@media screen and (max-width: 480px) {
+
+  /* Home section smaller */
+  .home {
+    height: auto;
+    padding: 8rem 0 3rem;
+  }
+
+  .container {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+
+  .home__title { font-size: 2.2rem; }
+
+  /* First image stays same — DO NOT TOUCH */
+  .img-container {
+    width: 280px;
+    height: 280px;
+  }
+  .img-container img {
+    height: 280px;
+  }
+
+  /* -------- FIX ONLY THE DON BEANI IMAGE -------- */
+
+  /* Stack the second section */
+  .home__container:nth-of-type(2) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Move image under the text */
+  .home__container:nth-of-type(2) .home__img {
+    order: 2;
+    margin-top: 1.2rem;
+    display: flex;
+    justify-content: center;
+  }
+
+  /* Make Don Beani image visible + smaller */
+  .home__container:nth-of-type(2) .home__img img {
+    width: 170px !important;
+    display: block;
+  }
+
+  .home__container:nth-of-type(2) .home__shadow {
+    width: 120px;
+    height: 20px;
+  }
+}
+
+/* Smaller phones */
+@media screen and (max-width: 375px) {
+
+  .home__title { font-size: 1.9rem; }
+
+  .img-container { width: 240px; height: 240px; }
+  .img-container img { height: 240px; }
+
+  .home__container:nth-of-type(2) .home__img img {
+    width: 140px !important;
+  }
+}
+
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+
+  /* Adjust home section text */
+  .home__title {
+    font-size: 3rem; /* bigger than phone, smaller than desktop */
+  }
+
+  .home__description {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  /* Second image (Don Beani) */
+  .home__container:nth-of-type(2) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .home__container:nth-of-type(2) .home__img {
+    order: 2;
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+  }
+
+  .home__container:nth-of-type(2) .home__img img {
+    width: 200px;
+    height: auto;
+    display: block;
+  }
+
+  /* Ensure close button shows */
+ 
+
+  .nav__item a {
+    font-size: 3rem; /* slightly bigger for tablet */
+    color: var(--text-color);
+  }
+
+  /* Optional: make nav list horizontal if needed */
+  .nav__list {
+    flex-direction: column;
+    row-gap: 1.5rem;
+  }
+}

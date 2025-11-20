@@ -1,0 +1,140 @@
+nav{
+  background-color: white;
+  box-shadow:3px 3px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav ul{
+  width: 100%;
+  list-style: none;
+/*  display: flex;*/
+  justify-content: flex-end;
+  align-items: center;
+}
+
+nav li{
+  height: 50px;
+}
+
+nav a{
+  height: 100%;
+  padding: 0 30px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  color: white;
+  
+}
+
+nav a:hover{
+   background-color: white;
+}
+
+nav li:first-child{
+  margin-right: auto;
+}
+
+
+
+.sidebar{
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 250px;
+  z-index: 999;
+  background-color: rgba(255, 255, 255, );
+  backdrop-filter: blur(10px);
+  box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+  display: none;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  color: black;
+}
+
+.sidebar li{
+  width: 100%;
+}
+
+.sidebar a{
+  width: 100%;
+}
+
+
+
+#myInput {
+  
+  background-position: 14px 12px;
+  background-repeat: no-repeat;
+  font-size: 16px;
+  padding: 14px 20px 12px 45px;
+  border: none;
+  background-color: transparent;
+
+}
+
+#myInput:focus {outline: 0px solid #ddd;}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f6f6f6;
+  min-width: 230px; 
+  height: 230px;
+  overflow: auto;
+  border: 1px solid #ddd;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown a:hover {background-color: #244855; color: white;}
+
+.show {display: block;}
+
+div.scroll-container {
+  overflow: auto;
+  white-space: nowrap;
+  padding: 50px;
+  background: url("https://i.makeagif.com/media/8-20-2022/-boNgt.gif");
+}
+
+div.scroll-container img {
+  padding: 1px;
+  margin-right: 100px;
+}
+
+/*SLIDING SHIIT CSS */
+.scrollshittext1{
+  margin-right: auto;
+  margin-left: auto;
+  width: 100%;
+  font-size: 100px;
+  text-align: center; 
+}
+
+.scrollshittext2{
+  margin-left: auto;
+  width: 50%;
+  margin-right: auto;
+  font-size: 50px;
+  text-align: center; 
+}
+
+/*.title1,.title2{
+  margin-right:auto;
+  margin-left: auto;
+}
+
+
+

@@ -1,0 +1,61 @@
+/* MAIN SEARCH BAR */
+.dropdownMain {
+  position: absolute;
+  right: 20px; /* distance from the right edge */
+  /* remove left and transform */
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 999;
+}
+
+/* ICON */
+.searchIconMain {
+  width: 28px;
+  height: 28px;
+  filter: brightness(0) invert(1); /* white icon */
+  cursor: pointer;
+}
+
+/* INPUT BOX */
+#navSearch {
+  width: 350px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.4);
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+  color: white;
+  font-size: 18px;
+  outline: none;
+}
+
+#navSearch::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+/* DROPDOWN */
+.dropdownMain-content {
+  display: none; /* hidden by default */
+  position: absolute;
+  top: 50px; /* below input */
+  left: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(12px);
+  border-radius: 10px;
+  padding: 5px 0;
+  max-height: 260px;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+/* DROPDOWN ITEMS */
+.dropdownMain-content a {
+  padding: 10px 16px;
+  display: block;
+  color: white;
+  font-size: 16px;
+  text-decoration: none;
+}
+

@@ -1,0 +1,955 @@
+ html {
+  scroll-behavior: smooth;
+}
+
+* {box-sizing: border-box}
+body {font-family: Verdana, sans-serif; margin:0}
+.mySlides {display: none}
+img {vertical-align: middle;}
+
+body {
+  font-family: "Lato", sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+#nav {
+  background-color: #244855;
+  color: white;
+
+}
+
+
+.navItem {
+  padding: 20px 50px;
+}
+
+.navTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.back {
+  font-size: 20px;
+  font-family: "Lato", sans-serif; ;
+  color: #E64833;
+  padding: 20px 50px;
+}
+
+.navBottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 80px;
+
+}
+
+.menuItem {
+  margin-right: 50px;
+  cursor: pointer;
+  color: lightgray;
+  font-weight: 400;
+}
+
+.slider {
+  background: url("https://i.pinimg.com/originals/14/ee/27/14ee27f1ee2970ffb44b1ea0eb156d7e.gif");
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 85%);
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+.sliderWrapper {
+  display: flex;
+  width: max-content;          /* important: expand horizontally to fit all slides */
+  transition: transform 1s ease-in-out;
+}
+
+
+.sliderItem {
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 100px;
+  position: relative;
+}
+
+.sliderBg {
+  width: 750px;
+  height: 750px;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.sliderImg {
+  z-index: 1;
+}
+
+.sliderTitle {
+  position: absolute;
+  top: 10%;
+  right: 10%;
+  font-size: 60px;
+  font-weight: 900;
+  text-align: center;
+  color: black;
+  z-index: 1;
+}
+
+.sliderPrice {
+  position: absolute;
+  top: 10%;
+  left: 10%;
+  font-size: 60px;
+  font-weight: 300;
+  text-align: center;
+  color: white;
+  border: 1px solid gray;
+  z-index: 1;
+}
+
+.buyButton {
+  position: absolute;
+  top: 50%;
+  right: 10%;
+  font-size: 30px;
+  font-weight: 900;
+  color: white;
+  border: 1px solid gray;
+  background-color: E64833;
+  z-index: 1;
+  cursor: pointer;
+}
+
+.buyButton:hover {
+  background-color: white;
+  color: black;
+}
+
+.sliderItem:nth-child(1) .sliderBg {
+  background-color: 90AEAD;
+}
+.sliderItem:nth-child(2) .sliderBg {
+  background-color:#DDA0DD ;
+}
+.sliderItem:nth-child(3) .sliderBg {
+  background-color: #CD5C5C;
+}
+.sliderItem:nth-child(4) .sliderBg {
+  background-color: #1f1f1f;
+}
+.sliderItem:nth-child(5) .sliderBg {
+  background-color: #FFF5EE;
+}
+
+.sliderItem:nth-child(1) .sliderPrice {
+  color: black;
+}
+.sliderItem:nth-child(2) .sliderPrice {
+  color: white;
+}
+.sliderItem:nth-child(3) .sliderPrice {
+  color: teal;
+}
+.sliderItem:nth-child(4) .sliderPrice {
+  color: cornflowerblue;
+}
+.sliderItem:nth-child(5) .sliderPrice {
+  color: cornsilk;
+}
+
+.features {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+  background-color: white;
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.featureIcon {
+  width: 50px;
+  height: 50px;
+}
+
+.featureTitle {
+  color: black;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 20px;
+}
+
+.featureDesc {
+  color: gray;
+  width: 50%;
+  height: 100px;
+}
+
+.product {
+  height: 100vh;
+  background-color: whitesmoke;
+  position: relative;
+  clip-path: polygon(0 15%, 100% 0, 100% 100%, 0% 100%);
+}
+
+.payment {
+  width: 500px;
+  height: 500px;
+  background-color: #90AEAD;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  padding: 10px 50px;
+  display: none;
+  flex-direction: column;
+  -webkit-box-shadow: 0px 0px 13px 2px rgb(144, 174, 173);
+  box-shadow: 0px 0px 13px 2px rgb(144, 174, 173);
+} 
+
+.payTitle {
+  font-size: 20px;
+  color: black;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.payInput {
+  padding: 10px;
+  margin: 10px 0px;
+  border: none;
+  border-bottom: 1px solid gray;
+}
+
+.payInput::placeholder {
+  color: rgb(163, 163, 163);
+}
+
+.cardIcons {
+  display: flex;
+}
+
+.cardIcon {
+  margin-right: 10px;
+}
+
+.cardInfo {
+  display: flex;
+  justify-content: space-between;
+}
+
+.sm {
+  width: 30%;
+}
+
+.payButton {
+  position: absolute;
+  height: 40px;
+  bottom: -40;
+  width: 100%;
+  left: 0;
+  -webkit-box-shadow: 0px 0px 13px 2px rgb(230, 72, 51);
+  box-shadow: 0px 0px 13px 2px rgb(230, 72, 51);
+  background-color: #FBE9D0 ;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.close {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  background-color: gray;
+  color: white;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 2px;
+}
+
+.productImg {
+  width: 50%;
+}
+
+.productDetails {
+  position: absolute;
+  top: 10%;
+  right: 0;
+  width: 40%;
+  padding: 50px;
+}
+
+.productTitle {
+  font-size: 75px;
+  font-weight: 900;
+}
+
+.productDesc {
+  font-style: 24px;
+  color: gray;
+}
+
+.colors,
+.sizes {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.color {
+  width: 32px;
+  height: 32px;
+  border-radius: 5px;
+  background-color: black;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.color:last-child {
+  background-color: darkblue;
+}
+
+.size {
+  padding: 5px 20px;
+  border: 1px solid black;
+  margin-right: 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.productButton {
+  float: right;
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+.slideshow-container{
+
+}
+
+.productButton:hover {
+  background-color: white;
+  color: black;
+}
+
+.productnext{
+  
+}
+
+slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Next & previous buttons */
+ .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: #90AEAD;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+
+.newSeason {
+  display: flex;
+}
+
+.nsItem {
+  flex: 1;
+  color: white;
+  display: flex;
+  height: 500px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transform: translate(1%, 1%);
+}
+.IMGcontainer {
+  position: relative;
+  text-align: center;
+  color: white;
+  /* Add the blur effect */
+  filter: blur(2px);
+  -webkit-filter: blur(2px);
+
+  /* Full height */
+  height: 100%;
+}
+
+.bottom-left {
+  position: absolute;
+  bottom: 8px;
+  left: 16px;
+}
+
+.top-left {
+  position: absolute;
+  top: 8px;
+  left: 16px;
+}
+
+.top-right {
+  position: absolute;
+  top: 8px;
+  right: 16px;
+}
+
+.bottom-right {
+  position: absolute;
+  bottom: 8px;
+  right: 16px;
+}
+
+.centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.footertu{
+  background-image: url(https://preview.redd.it/0w8k67nd28971.gif?width=500&auto=webp&s=f5182e498e9e0c1cc8be9dd5e86d77783c9a7897);
+  /* Full height */
+  height: 850px; 
+
+  /* Center and scale the image nicely */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.ftext{
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0, 0.4); /* Black w/opacity/see-through */
+  color: white;
+  font-weight: bold;
+  border: 3px solid #f1f1f1;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 80%;
+  padding: 10px;
+  text-align: center;
+}
+
+
+
+
+.nsImg {
+  width: 100%;
+  height: 500px;
+}
+
+.nsTitle {
+  font-size: 40px;
+}
+
+.nsButton {
+  padding: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+footer {
+  display: flex;
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0, 0.7 ); /* Black w/opacity/see-through */
+  color: white;
+}
+
+.footerLeft {
+  flex: 2;
+  display: flex;
+  justify-content: space-between;
+  padding: 50px;
+}
+
+.fMenuTitle {
+  font-size: 16px;
+}
+
+.fList {
+  padding: 0;
+  list-style: none;
+}
+
+.fListItem {
+  margin-bottom: 10px;
+  color: gray;
+  cursor: pointer;
+}
+
+.footerRight {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.fInput {
+  padding: 5px;
+}
+
+.fButton {
+  padding: 5px;
+  background-color: black;
+  color: white;
+}
+
+.fIcons{
+  display: flex;
+}
+
+.fIcon{
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.fListItem{
+  text-decoration: none;
+  color: gray;
+}
+
+.fkinglinks{
+  line-height: 1.7;
+}
+.copyright{
+  font-weight: 300;
+  font-size: 14px;
+}
+
+@media screen and (max-width:480px) {
+  nav{
+    padding: 20px;
+  }
+
+  .search{
+    display: none;
+  }
+
+  .navBottom{
+    flex-wrap: wrap;
+  }
+
+  .menuItem{
+    margin: 20px;
+    font-weight: 700;
+    font-size: 20px;
+  }
+
+  .slider{
+    clip-path: none;
+  }
+
+  .sliderImg{
+    width: 90%;
+  }
+
+  .sliderBg{
+    width: 100%;
+    height: 100%;
+  }
+
+  .sliderTitle{
+    display: none;
+  }
+
+  .sliderPrice{
+    top: unset;
+    bottom: -50;
+    left: 0;
+    background-color: lightgrey;
+  }
+
+  .buyButton{
+    right: 0;
+    top: 0;
+  }
+
+  .features{
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 85%);
+
+  }
+
+  .product{
+    clip-path: none ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .productImg{
+    width: 80%;
+  }
+
+  .productDetails{
+    width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    top: 0;
+  }
+
+  .productTitle{
+    font-size: 50px;
+    margin: 0;
+  }
+
+  .gallery{
+    display: none;
+  }
+
+  .newSeason{
+    flex-direction: column;
+  }
+
+  .nsItem:nth-child(2){
+    padding: 50px;
+  }
+
+  footer{
+    flex-direction: column;
+    align-items: center;
+
+  }
+
+  .fListItem{
+    font-size: 15px;
+     gap: 30px
+  }
+
+
+  .footerLeft{
+    padding: 20px;
+    width: 90%;
+  }
+
+  .footerRight{
+    padding: 20px;
+    width: 90%;
+    align-items: center;
+    background-color: #244855;
+  }
+
+  .payment{
+    width: 90%;
+    padding: 20px;
+  }
+
+  .checked {
+  color: orange;
+}
+
+
+#myInput:focus { outline: 0px solid #ddd; }
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f6f6f6;
+  min-width: 400px;
+  max-height: 230px;      /* max height for scrolling */
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown a:hover {
+  background-color: #244855;
+  color: white;
+}
+
+.show {
+  display: block;
+}
+
+.highlight {
+  background-color: #7E959C;
+  font-weight: bold;
+}
+
+
+/* Make the input transparent and text white */
+#myInputSidebar {
+  background-color: rgba(255, 255, 255, 0); /* fully transparent */
+  color: white; /* text color */
+  border: 1px solid white; /* optional border */
+  padding: 8px 12px;
+  border-radius: 5px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Placeholder text in white */
+#myInputSidebar::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Remove focus outline */
+#myInputSidebar:focus {
+  outline: none;
+}
+
+/* Adjust the dropdown for sidebar */
+#myDropdownSidebar {
+  background-color: rgba(36, 72, 85, 0.8); /* semi-transparent dropdown */
+  color: white;
+  border: 2px solid white;
+}
+
+#myDropdownSidebar a {
+  color: white; /* white links */
+}
+
+#myDropdownSidebar a:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: black; /* highlight on hover */
+}
+
+
+.searchsectionsidebar{
+  display: flex;
+  
+}
+
+
+/* Force dropdown to use flexbox */
+.sidebar-search {
+  display: flex;
+  align-items: center;       /* vertical alignment */
+  gap: 8px;                  /* space between icon and input */
+}
+
+/* Input styling */
+#myInputSidebar {
+  flex: 1;                    /* input fills remaining space */
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background-color: transparent; /* optional for sidebar */
+  color: white;                 /* optional for sidebar text */
+}
+
+/* Make the search icon size fixed */
+.search-icon {
+  width: 24px;
+  height: 24px;
+}
+
+
+search-component {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+/* FORCE icon size */
+.search-component .search-icon {
+    width: 20px !important;
+    height: 20px !important;
+    object-fit: contain !important;
+}
+
+/* FORCE input design (sidebar + navbar compatible) */
+.search-component .search-input {
+    flex: 1 !important;
+    padding: 6px 8px !important;
+    border-radius: 6px !important;
+    font-size: 14px !important;
+    border: 1px solid rgba(255, 255, 255, 0.35) !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+}
+
+/* Placeholder color */
+.search-component .search-input::placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* Transparent dropdown with blur */
+.dropdown-content {
+    background: rgba(0,0,0,0.35) !important;
+    backdrop-filter: blur(6px) !important;
+    border: 1px solid rgba(255,255,255,0.12) !important;
+    padding: 6px !important;
+    border-radius: 10px !important;
+    max-height: 230px !important;
+    overflow-y: auto !important;
+    display: none;
+}
+
+/* White text links */
+.dropdown-content a {
+    color: white !important;
+    padding: 8px 10px !important;
+    border-radius: 6px !important;
+}
+
+/* Hover highlight */
+.dropdown-content a:hover {
+    background: rgba(255,255,255,0.15) !important;
+}
+
+sliderWrapperSIDE {
+  display: flex;
+  width: max-content;          /* expand horizontally to fit all slides */
+  transition: transform 1s ease-in-out;
+}
+
+/* Menu item style for sidebar */
+.menuItemSIDE {
+  margin-right: 50px;
+  cursor: pointer;
+  color: lightgray;
+  font-weight: 400;
+}
+
+/* Optional: active menu highlight */
+.menuItemSIDE.active {
+  color: white;
+  font-weight: 700;
+}
+
+/* Show dropdown */
+.dropdown-show {
+    display: block !important;
+}
+@media only screen and (max-width:800px) {
+  /* For tablets: */
+  .back {
+    width: 80%;
+    padding: 0;
+  }
+  .right {
+    width: 100%;
+  }
+}
+
+
+@media only screen and (max-width:500px) {
+  /* For mobile phones: */
+  .back {
+    width: 80%;
+    padding: 0;
+  }
+  .menu, .main, .right {
+    width: 100%;
+  }
+}
+
+
+.flimanationscroll{
+  background-color: white;
+  color: black;
+  margin-right: auto;
+  margin-left: auto;
+}
+

@@ -1,0 +1,241 @@
+.dropdownMain{
+    flex
+}
+
+
+
+.menuICON{
+    display: none;
+}
+
+
+
+/* Extra Small Phones Start */
+@media (max-width: 480px) {
+    .dropdownMain {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+    }
+    
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+    }
+
+    .menuICON{
+        display: flex;
+        
+    }
+
+    .searchnav{
+    display: none;
+    }
+
+
+
+    .sidebar{ position: fixed; 
+        top: 0; 
+        right: 0; 
+        height: 100vh; 
+        width: 100%; 
+        z-index: 999; 
+        background-color: rgba(31, 75, 86, 0.1); 
+        background-image: url("https://i.pinimg.com/originals/f2/a3/ec/f2a3ece92f445abf9a9fb66f5d2f4718.gif"); 
+        backdrop-filter: blur(10px); 
+        box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1); 
+        display: none; 
+        flex-direction: column; 
+        color: black; 
+        font-family: Verdana; 
+        }
+
+    .sidebar::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("https://i.pinimg.com/originals/90/23/7f/90237fe355d87819c64399ad81f36c9e.gif");
+    background-size: cover;
+    background-position: center;
+    z-index: -1;            /* behind the color */
+
+    /* blur only the image */
+    filter: blur(9px);
+
+    /* avoid blur edge borders */
+    transform: scale(1.05);
+    }
+
+    .navBottom{
+        display: none;
+    }
+
+    .slider{
+        width: 100%;
+    }
+
+    .sliderImg, .bookimg {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    .featureTitle{
+        font-size: 15px;
+    }
+
+    .featureIcon{
+        width: 40px;
+        height: 40px;
+    }
+
+    .featureDesc{
+        font-size: 10px;
+    }
+
+    .features {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .features > * {
+        width: calc(50% - 20px); /* 2 per row */
+    }
+
+    .scrollshittext1{
+        font-size: 50px; /* smaller for tiny screens */
+    }
+
+    .scrollshittext2{
+        font-size: 30px;
+    }
+
+    .scroll-container{
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .sidebartitle{
+        color: white;
+    }
+
+    .menuICON{
+        margin-left: auto;
+        margin-right: 30px;
+    }
+
+    .dropdown1{
+        z-index: 99999;
+    }
+
+    .navTop {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.search {
+    flex: 1;
+    min-width: 0;   /* IMPORTANT FIX */
+}
+
+.search input {
+    width: 100%;
+    min-width: 0;   /* IMPORTANT FIX */
+}
+
+.nevRight {
+    display: flex;
+    margin-left: auto;
+}
+
+.menuICON {
+    display: flex;
+    margin-left: auto;
+    margin-right: 20px;
+
+
+}
+
+
+
+    
+navTop {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    flex-wrap: nowrap;
+    padding-left: 10px;   /* small padding inside */
+    padding-right: 10px;  /* prevents menu icon from hitting edge */
+    box-sizing: border-box;
+}
+
+.navTop > .navItem {
+    flex: 0 1 auto;       /* prevents items from growing too wide */
+    min-width: 0;         /* critical for tiny screens */
+}
+
+.search {
+    flex: 1 1 auto;       /* fills remaining space */
+    min-width: 0;         /* allows shrinking */
+}
+
+.search input {
+    width: 100%;
+    min-width: 0;         /* allows shrinking */
+}
+
+.nevRight {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;       /* do not let it shrink too much */
+}
+
+.menuICON {
+    display: flex;
+    margin-left: auto;
+    /* remove margin-right; padding on parent handles spacing */
+    cursor: pointer;
+}
+
+#myDropdownSidebar a {
+    height: 40px;
+    line-height: 40px;
+    display: block;
+    padding: 0 10px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+}
+
+/* Optional extra tweak for very small phones */
+@media (max-width: 375px) {
+    .navTop {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
